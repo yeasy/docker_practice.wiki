@@ -45,7 +45,7 @@ $ git reset --hard origin/legacy-pages
 更新之后启动容器
 
 ```bash
-$ docker-compose up
+$ docker-compose up windows
 ```
 
 之后打开浏览器，在地址栏输入 `127.0.0.1:4000` 即可开始阅读。
