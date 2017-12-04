@@ -10,3 +10,4 @@
 |给项目提建议                      | `suggestion`| [#142](https://github.com/yeasy/docker_practice/issues/142)|
 |提问关于 `Docker` 或项目的问题          | `question`   | [#260](https://github.com/yeasy/docker_practice/issues/260)|
 |`GitBook` 相关问题               |`gitbook`     | [#127](https://github.com/yeasy/docker_practice/issues/127) |
+| 需要帮忙， 欢迎任何人志愿帮忙修正             |`help wanted`     |  |
