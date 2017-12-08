@@ -9,3 +9,5 @@
 须知：
 
 * 新手可能最先遇到的就是安装问题，请务必仔细查看 [安装一节](https://github.com/yeasy/docker_practice/tree/master/install)。
+
+* 尽可能通过 GitHub [Issue](https://github.com/yeasy/docker_practice/issues/new) 提出问题，方便更多的人进行交流。
